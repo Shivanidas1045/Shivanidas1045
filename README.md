@@ -51,7 +51,7 @@
 
 ---
 
-### 🎯 Goals for 2025
+### 🎯 Goals for 2026
 - ✅ Get hired as a front-end developer
 - 🚀 Build 5+ real-world projects
 
