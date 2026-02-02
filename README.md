@@ -28,7 +28,7 @@
 ### 📫 Contact Me
 - 📧 Email: [dasshivani313@gmail.com](mailto:dasshivani313@gmail.com)
 - 💼 LinkedIn: [Visit My LinkedIn Profile](https://www.linkedin.com/in/shivani-das-8b92b6268?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app) 
-- 📄 [My Resume](https://drive.google.com/file/d/1qY2XlMP72t2oGtT54x9gdgetEuSWmNVC/view?usp=sharing) 
+- 📄 [My Resume](https://drive.google.com/file/d/12MN8oW-JfusJa0V4rDHPFG87HwXKviJM/view) 
 
 ---
 
