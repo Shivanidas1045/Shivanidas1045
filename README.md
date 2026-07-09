@@ -1,64 +1,130 @@
 <h1 align="center">Hi 👋, I'm Shivani Das</h1>
 
+<h3 align="center">
+Front-End Developer | React Developer | Building Responsive & Modern Web Applications
+</h3>
+
 <p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00BFFF&center=true&vCenter=true&width=435&lines=Front-End+Developer;React+%7C+Redux+%7C+JavaScript;Currently+Learning+MERN+Stack"
-    alt="Typing SVG"
-/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&lines=Front-End+Developer;React.js+%7C+Redux+Toolkit+Developer;Passionate+about+Modern+Web+Development;Always+Learning+and+Building+Projects" alt="Typing SVG" />
 </p>
 
+---
+
+# 👩‍💻 About Me
+
+- 💙 Passionate Front-End Developer who enjoys building clean, responsive, and user-friendly web applications.
+- ⚛️ Skilled in developing modern applications using React.js and Redux Toolkit.
+- 🎯 Focused on writing reusable, maintainable, and scalable code.
+- 📚 Continuously improving my JavaScript, React, and front-end development skills.
+- 🚀 Currently building real-world projects to strengthen my portfolio.
+- 🤝 Open to Front-End Developer opportunities and collaborations.
 
 ---
 
-### 🌟 About Me
-- 👩‍💻 I'm a passionate **Front-End Developer**
-- 🌱 Currently learning **MERN Stack** (MongoDB, Express.js, React.js, Node.js)
-- 📚 Constantly upgrading my skills and building projects
-- ⚡ I love turning designs into real, responsive websites
+# 🛠️ Tech Stack
 
----
-
-### 💻 Tech Stack
+### Languages
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,redux,bootstrap,tailwind,git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=html,css,js" />
+</p>
+
+### Frontend
+<p>
+<img src="https://skillicons.dev/icons?i=react,redux,tailwind,bootstrap,materialui" />
+</p>
+
+### Tools & Platforms
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,netlify" />
 </p>
 
 ---
 
-### 📫 Contact Me
-- 📧 Email: [dasshivani313@gmail.com](mailto:dasshivani313@gmail.com)
-- 💼 LinkedIn: [Visit My LinkedIn Profile](https://www.linkedin.com/in/shivani-das-8b92b6268?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app) 
-- 📄 [My Resume](https://drive.google.com/file/d/12MN8oW-JfusJa0V4rDHPFG87HwXKviJM/view) 
+# 💼 Featured Skills
+
+- Responsive Web Design
+- Single Page Applications (SPA)
+- React Hooks
+- State Management (Redux Toolkit)
+- Component-Based Architecture
+- REST API Integration
+- Responsive UI Development
+- Git & GitHub
+- Website Deployment
+- Clean & Reusable Code
 
 ---
 
-### 📈 GitHub Stats
+# 🚀 Projects
+
+- 🎵 **Dhunn** – Music Streaming UI
+- 💰 **KharchaPatra** – Expense Tracker
+- 🏨 **StayIn** – Hotel Booking Website
+- 🛒 **Shopyard** – E-commerce Platform
+
+> More exciting projects are coming soon...
+
+---
+
+# 📈 GitHub Stats
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shivanidas1045&show_icons=true&theme=radical" width="45%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shivanidas1045&theme=radical" width="45%" />
+<img src="https://github-readme-stats.vercel.app/api?username=shivanidas1045&show_icons=true&theme=tokyonight" width="47%" />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=shivanidas1045&theme=tokyonight" width="47%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivanidas1045&layout=compact&theme=radical" width="45%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivanidas1045&layout=compact&theme=tokyonight" width="47%" />
 </p>
 
 ---
 
-### 🔥 Fun Facts
-- 🌿 I love learning new web technologies
-- 🧠 Learning in public through projects and GitHub
-- 🤝 Open to collaboration on creative and real-world projects
+# 🌱 Currently Learning
+
+- Advanced JavaScript
+- React Performance Optimization
+- React Ecosystem
+- Front-End Best Practices
 
 ---
 
-### 🎯 Goals for 2026
-- ✅ Get hired as a front-end developer
-- 🚀 Build 5+ real-world projects
+# 📫 Connect With Me
 
+📧 **Email:** dasshivani313@gmail.com
+
+💼 **LinkedIn:**  
+https://www.linkedin.com/in/shivani-das-8b92b6268
+
+📄 **Resume:**  
+https://drive.google.com/file/d/12MN8oW-JfusJa0V4rDHPFG87HwXKviJM/view
+
+---
+
+# 🎯 2026 Goals
+
+- 💼 Secure a Front-End Developer role
+- 🚀 Build production-ready React applications
+- 🌍 Contribute to Open Source
+- 📈 Strengthen JavaScript & React expertise
+- ⭐ Maintain an active GitHub profile
+
+---
+
+# ⚡ Fun Facts
+
+- 🌿 I enjoy turning ideas into beautiful user interfaces.
+- 📚 I believe in learning by building.
+- 💙 Always excited to explore modern web technologies.
 
 ---
 
 <div align="center">
-  <img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" width="300" />
-</div>
 
+### ⭐ Thanks for visiting my profile!
+
+If you like my work, consider giving a ⭐ to my repositories.
+
+<img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="280"/>
+
+</div>
