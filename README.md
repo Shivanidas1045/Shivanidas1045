@@ -35,7 +35,7 @@ Front-End Developer | React Developer | Building Responsive & Modern Web Applica
 
 ### Tools & Platforms
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,netlify" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,netlify,codepen,codesandbox" />
 </p>
 
 ---
