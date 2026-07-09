@@ -61,8 +61,7 @@ Front-End Developer | React Developer | Building Responsive & Modern Web Applica
 - 💰 **KharchaPatra** – Expense Tracker
 - 🏨 **StayIn** – Hotel Booking Website
 - 🛒 **Shopyard** – E-commerce Platform
-
-> More exciting projects are coming soon...
+- 📝 **Medium** -   Blog Writing Platform
 
 ---
 
