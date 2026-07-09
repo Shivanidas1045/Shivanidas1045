@@ -37,7 +37,10 @@ Front-End Developer | React Developer | Building Responsive & Modern Web Applica
 <p>
 <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,netlify,codepen,codesandbox" />
 </p>
-
+ <p>
+  <img src="https://img.shields.io/badge/CodeSandbox-151515?style=for-the-badge&logo=codesandbox&logoColor=white" />
+  <img src="https://img.shields.io/badge/CodePen-000000?style=for-the-badge&logo=codepen&logoColor=white" />
+</p>
 ---
 
 # 💼 Featured Skills
