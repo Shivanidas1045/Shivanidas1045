@@ -101,23 +101,6 @@ https://www.linkedin.com/in/shivani-das-8b92b6268
 📄 **Resume:**  
 https://drive.google.com/file/d/12MN8oW-JfusJa0V4rDHPFG87HwXKviJM/view
 
----
-
-# 🎯 2026 Goals
-
-- 💼 Secure a Front-End Developer role
-- 🚀 Build production-ready React applications
-- 🌍 Contribute to Open Source
-- 📈 Strengthen JavaScript & React expertise
-- ⭐ Maintain an active GitHub profile
-
----
-
-# ⚡ Fun Facts
-
-- 🌿 I enjoy turning ideas into beautiful user interfaces.
-- 📚 I believe in learning by building.
-- 💙 Always excited to explore modern web technologies.
 
 ---
 
